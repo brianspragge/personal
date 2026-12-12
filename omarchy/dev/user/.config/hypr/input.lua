@@ -11,6 +11,7 @@ hl.config({
     touchpad = {
       natural_scroll = true,
       scroll_factor = 0.3,
+      -- disable_while_typing = true,
     },
   },
 })
@@ -24,6 +25,14 @@ hl.device({
 hl.device({
   name = "tpps/2-synaptics-trackpoint",
   sensitivity = -1,
+})
+
+-- ELAN touchpad: no speed-dependent pointer acceleration.
+-- Leaving accel_profile unset falls back to libinput's adaptive profile,
+-- which accelerates fast movements and drags behind slow ones.
+hl.device({
+  name = "elan06c2:00-04f3:3195-touchpad",
+  accel_profile = "flat",
 })
 
 -- Scroll nicely in the terminal

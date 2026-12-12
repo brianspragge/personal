@@ -88,6 +88,7 @@ done
 
 # opencode
 copy_one "$BASE/.config/opencode/cli.json" "$HOME/.config/opencode/cli.json" "opencode/cli.json"
+copy_one "$BASE/.config/opencode/AGENTS.md" "$HOME/.config/opencode/AGENTS.md" "opencode/AGENTS.md"
 
 # scripts in .local/bin
 copy_one "$BASE/.local/bin/getcolor"  "$HOME/.local/bin/getcolor"  "getcolor"
