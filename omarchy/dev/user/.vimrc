@@ -90,14 +90,14 @@ nnoremap g# g#zz
 nnoremap <C-h> :bp<CR>
 nnoremap <C-l> :bn<CR>
 
-" TODO: only affect first = and space
+" TODO: only affect first ' ' and '='
 " Align text based on ' '
 vnoremap <leader><space> :!column -t -o ' ' -s ' '<CR>
 " Align text based on '='
 vnoremap <leader>= :!column -t -o = -s =<CR>
 
-" move indent logic to ~/.vim/indent/whatever-language.vim if below is 'on'
 " TODO: I don't remember what this does anymore, research it
+" move indent logic to ~/.vim/indent/whatever-language.vim if below is 'on'
 filetype plugin indent on
 " =======================
 " ===      !ASM      ====
@@ -131,6 +131,8 @@ nnoremap <leader>d :w<CR>:!clear; gcc -g -std=c11 -Wall -Wextra -Wconversion -fs
 nnoremap <leader>q :w<CR>:!x86_64-w64-mingw32-gcc -std=c11 -S -fverbose-asm -masm=intel -Wall -Wextra -Wconversion % -o /tmp/vim_temp.s<CR>:vs /tmp/vim_temp.s<CR>
 " compile+run current WINDOWS file
 nnoremap <leader>w :w<CR>:!clear; x86_64-w64-mingw32-gcc -std=c11 -Wall -Wextra -Wconversion % -o %< && wine %<<CR>
+" jump to file ".vim/after/syntax/c.vim" to add more variables quickly
+nnoremap <leader>v :w<CR>:edit ~/.vim/after/syntax/c.vim<CR>
 
 " =======================
 " ===      !C++      ====
