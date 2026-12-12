@@ -103,7 +103,7 @@ filetype plugin indent on
 " ===      !ASM      ====
 autocmd FileType asm setlocal
   \ expandtab
-  \ shiftwidth=8
+  \ shiftwidth=4
   \ softtabstop=-1
   \ autoindent
 nnoremap <leader>f :w<CR>:!fasm % && ld -o %< %<.o<CR>
